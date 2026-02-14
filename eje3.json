@@ -1,0 +1,127 @@
+{
+  "title": "Eje 3: Transformación del Estado (Condición de Viabilidad – 4 Estrategias, 12 Líneas)",
+  "description": "Sin transformación del Estado, cualquier plan de gobierno, por bien diseñado que esté, será letra muerta. La recuperación de las instituciones para el bien común es condición sine qua non para que el poder sirva al pueblo y no se sirva de él.",
+  "estrategias": [
+    {
+      "estrategia": "Recuperación Integridad Republicana",
+      "lineas": [
+        {
+          "id": 1,
+          "linea": "Anticorrupción",
+          "propuestas": "Derogar 25 leyes pro-crimen; Fortalecer Contraloría +30%; Ley de extinción de dominio",
+          "metas": "Impunidad: 85% → 40%; Inversión S/1,250M"
+        },
+        {
+          "id": 2,
+          "linea": "Reforma Justicia",
+          "propuestas": "Jueces meritocráticos; Procesos ágiles; Sistema penal efectivo",
+          "metas": "Confianza: 15% → 50%; Inversión S/4,800M"
+        },
+        {
+          "id": 3,
+          "linea": "Seguridad Pública",
+          "propuestas": "Policía comunitaria; 100 bases avanzadas; Recuperación territorios",
+          "metas": "Homicidios: 8.2 → 4.5; Inversión S/7,500M"
+        },
+        {
+          "id": 4,
+          "linea": "Transparencia",
+          "propuestas": "Portal único de transparencia; Compras electrónicas obligatorias",
+          "metas": "Índice Percepción Corrupción: 35 → 55; Inversión S/450M"
+        }
+      ]
+    },
+    {
+      "estrategia": "Rediseño Institucional",
+      "lineas": [
+        {
+          "id": 5,
+          "linea": "Reorganización Ministerial",
+          "propuestas": "19 → 13 ministerios; 5 agencias ejecutoras",
+          "metas": "Ahorro S/2,400M; Inversión S/850M"
+        },
+        {
+          "id": 6,
+          "linea": "Servicio Civil",
+          "propuestas": "Carrera pública meritocrática; Capacitación continua",
+          "metas": "Servidores en carrera: 26% → 70%; Inversión S/3,200M"
+        },
+        {
+          "id": 7,
+          "linea": "Simplificación",
+          "propuestas": "Eliminación de requisitos innecesarios; Ventanilla única digital",
+          "metas": "Reducción 50% de procedimientos"
+        }
+      ]
+    },
+    {
+      "estrategia": "Descentralización Efectiva",
+      "lineas": [
+        {
+          "id": 8,
+          "linea": "Macrorregiones",
+          "propuestas": "6 macrorregiones salud; 7 macrorregiones educación",
+          "metas": "Llegar a 100% de territorios con servicios básicos"
+        }
+      ]
+    },
+    {
+      "estrategia": "Proyección Internacional y Reforma Política",
+      "lineas": [
+        {
+          "id": 9,
+          "linea": "Reforma Congreso",
+          "propuestas": "Bicameralidad funcional; Transparencia total; Reducción privilegios",
+          "metas": "Confianza Congreso +25%"
+        }
+      ]
+    }
+  ],
+  "detalle": [
+    {
+      "id": 1,
+      "titulo": "Anticorrupción",
+      "contenido": "La corrupción sistémica es el cáncer que devora al Estado. Sin integridad republicana, cualquier plan es inviable. Derogar leyes pro-crimen y fortalecer la Contraloría no es solo técnico: es recuperar la confianza en las instituciones para que el poder sirva al pueblo y no se sirva de él."
+    },
+    {
+      "id": 2,
+      "titulo": "Reforma Justicia",
+      "contenido": "Un sistema de justicia lento, ineficiente y capturado niega la libertad real. La meritocracia judicial y procesos ágiles son indispensables para que la justicia deje de ser un privilegio y se convierta en un derecho efectivo para todos."
+    },
+    {
+      "id": 3,
+      "titulo": "Seguridad Pública",
+      "contenido": "Sin seguridad no hay libertad. La presencia territorial efectiva de la policía y la recuperación de territorios controlados por el crimen son condiciones para que los peruanos puedan ejercer sus derechos sin miedo constante."
+    },
+    {
+      "id": 4,
+      "titulo": "Transparencia",
+      "contenido": "La opacidad alimenta la corrupción. Un portal único de transparencia y compras electrónicas obligatorias permiten que los ciudadanos controlen el uso de sus recursos y exijan rendición de cuentas real."
+    },
+    {
+      "id": 5,
+      "titulo": "Reorganización Ministerial",
+      "contenido": "Un Estado obeso e ineficiente desperdicia recursos que deberían ir a servicios públicos. La reducción de ministerios y creación de agencias ejecutoras especializadas busca eficiencia sin sacrificar cobertura."
+    },
+    {
+      "id": 6,
+      "titulo": "Servicio Civil",
+      "contenido": "Un servicio civil precario y politizado impide que el Estado cumpla su función. La carrera pública meritocrática es condición para tener funcionarios profesionales y comprometidos con el bien común."
+    },
+    {
+      "id": 7,
+      "titulo": "Simplificación",
+      "contenido": "La burocracia excesiva es una barrera a la libertad económica y al acceso a derechos. La eliminación de requisitos innecesarios y la ventanilla única digital son pasos para un Estado facilitador, no obstaculizador."
+    },
+    {
+      "id": 8,
+      "titulo": "Macrorregiones",
+      "contenido": "La descentralización actual es fragmentada e ineficaz. Las macrorregiones permiten llevar servicios básicos a todos los territorios, reduciendo brechas y garantizando equidad territorial."
+    },
+    {
+      "id": 9,
+      "titulo": "Reforma Congreso",
+      "contenido": "Un Congreso con baja aprobación y privilegios excesivos erosiona la democracia. La bicameralidad funcional y la transparencia total buscan recuperar la legitimidad y confianza en el poder legislativo."
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "title": "Eje 2: Desarrollo Económico (Condiciones Materiales – 8 Ejes, 3 Estrategias)",
+  "description": "La economía es un medio para el desarrollo humano, no un fin en sí misma. De nada sirve crecer si no todos viven mejor. Este eje busca condiciones materiales que habiliten la libertad real de las personas, reduciendo la precariedad y la informalidad.",
+  "estrategias": [
+    {
+      "estrategia": "Empoderamiento Ciudadano",
+      "ejes": [
+        {
+          "id": 1,
+          "eje": "1. Servicios Digitales",
+          "propuestas": "Plataforma única de trámites; DNI electrónico; Gobierno digital accesible",
+          "metas": "80% de trámites digitalizados en 4 años"
+        },
+        {
+          "id": 2,
+          "eje": "2. Trabajo y Emprendimiento",
+          "propuestas": "Registro de empresa en 24 horas; Microcréditos accesibles; Formalización simplificada",
+          "metas": "Abrir empresa: 26.5 → 5 días; Reducción significativa de informalidad"
+        },
+        {
+          "id": 3,
+          "eje": "3. Seguridad Social",
+          "propuestas": "Sistema mixto de pensiones; Seguro de desempleo; Pensión mínima digna",
+          "metas": "70% de adultos mayores con pensión digna"
+        }
+      ]
+    },
+    {
+      "estrategia": "Transformación Productiva",
+      "ejes": [
+        {
+          "id": 4,
+          "eje": "4. Renovación Matriz Productiva",
+          "propuestas": "Clústeres regionales; I+D+i; Bioeconomía y agroindustria",
+          "metas": "Diversificación productiva; Mayor valor agregado"
+        },
+        {
+          "id": 5,
+          "eje": "5. Integración Financiera",
+          "propuestas": "Bancarización universal; Fintech para MYPES; Crédito accesible",
+          "metas": "Cuentas bancarias: 43% → 100%"
+        }
+      ]
+    },
+    {
+      "estrategia": "Integración Territorial",
+      "ejes": [
+        {
+          "id": 6,
+          "eje": "6. Infraestructura",
+          "propuestas": "Red nacional de fibra óptica; Puertos hub; Conectividad multimodal",
+          "metas": "Costos logísticos: 25% → 15%; Inversión 6% PBI anual"
+        },
+        {
+          "id": 7,
+          "eje": "7. Planeamiento Territorial",
+          "propuestas": "Zonificación ecológica-económica; Catastro completo; Ciudades compactas",
+          "metas": "Catastro nacional completo; Ordenamiento territorial efectivo"
+        },
+        {
+          "id": 8,
+          "eje": "8. Economía Circular",
+          "propuestas": "Ley de responsabilidad extendida del productor; Reciclaje formal; Empleos verdes",
+          "metas": "Residuos: 8M ton/año reciclados; Generación de empleo verde"
+        }
+      ]
+    }
+  ],
+  "detalle": [
+    {
+      "id": 1,
+      "titulo": "1. Servicios Digitales",
+      "contenido": "De nada sirve tener derecho a servicios públicos si los trámites son interminables y excluyentes. La plataforma única y el DNI electrónico eliminan barreras burocráticas, habilitando la libertad real de los ciudadanos al interactuar con el Estado. El gobierno digital no es solo eficiencia, es inclusión y dignidad."
+    },
+    {
+      "id": 2,
+      "titulo": "2. Trabajo y Emprendimiento",
+      "contenido": "La informalidad condena a millones a la precariedad y a la exclusión de derechos laborales y protección social. Simplificar la formalización y facilitar el emprendimiento no es solo un tema económico: es garantizar que cada persona pueda construir su proyecto de vida con autonomía y dignidad."
+    },
+    {
+      "id": 3,
+      "titulo": "3. Seguridad Social",
+      "contenido": "Un adulto mayor sin pensión digna no es libre. Un sistema de seguridad social mixto y universal es condición para la libertad real, permitiendo que las personas planifiquen su vida sin el miedo constante a la pobreza en la vejez."
+    },
+    {
+      "id": 4,
+      "titulo": "4. Renovación Matriz Productiva",
+      "contenido": "La dependencia de commodities y la baja productividad condenan al Perú a ciclos de auge y crisis. La renovación de la matriz productiva hacia sectores de mayor valor agregado y sostenibilidad es indispensable para generar empleo digno y reducir la vulnerabilidad externa."
+    },
+    {
+      "id": 5,
+      "titulo": "5. Integración Financiera",
+      "contenido": "Sin acceso al sistema financiero formal, millones quedan excluidos de oportunidades de ahorro, inversión y protección. La bancarización universal y el impulso al fintech para MYPES son herramientas para democratizar el acceso al crédito y habilitar el desarrollo económico inclusivo."
+    },
+    {
+      "id": 6,
+      "titulo": "6. Infraestructura",
+      "contenido": "La infraestructura deficiente aumenta costos logísticos y reduce competitividad. Una red moderna de conectividad multimodal es condición para integrar territorios, reducir brechas y habilitar el acceso efectivo a mercados y servicios."
+    },
+    {
+      "id": 7,
+      "titulo": "7. Planeamiento Territorial",
+      "contenido": "La expansión urbana caótica y la falta de ordenamiento territorial generan conflictos y desperdicio de recursos. La zonificación ecológica-económica y el catastro completo son pasos imprescindibles para un desarrollo armónico y sostenible."
+    },
+    {
+      "id": 8,
+      "titulo": "8. Economía Circular",
+      "contenido": "La economía lineal actual genera residuos masivos y contaminación. La transición a una economía circular no solo protege el medio ambiente, sino que crea empleo verde y reduce dependencia de recursos no renovables, contribuyendo a la sostenibilidad intergeneracional."
+    }
+  ]
+}

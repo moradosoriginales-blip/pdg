@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plan de Gobierno Partido Morado 2026-2031</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Estilos -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/c/c7/Partido_Morado_logo.svg" alt="Partido Morado" height="40">
+                Partido Morado
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#vision">Visión</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#diagnostico">Diagnóstico</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#ejes">Ejes</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#matriz">Matriz</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#conclusion">Conclusión</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Sidebar Toggle Button -->
+    <button class="sidebar-toggle" id="sidebarToggle">
+        <i class="fas fa-bars"></i> Menú
+    </button>
+
+    <!-- Sidebar Overlay -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <!-- Sidebar -->
+    <div class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <h4><i class="fas fa-sitemap me-2"></i>Índice del Plan</h4>
+        </div>
+        <ul class="sidebar-nav">
+            <li><a href="#vision" class="nav-link"><i class="fas fa-eye"></i> Visión General y Principios</a></li>
+            <li><a href="#diagnostico" class="nav-link"><i class="fas fa-exclamation-triangle"></i> Diagnóstico Nacional</a></li>
+            <li><a href="#ejes" class="nav-link"><i class="fas fa-cogs"></i> Ejes Estratégicos</a></li>
+            <li><a href="#matriz" class="nav-link"><i class="fas fa-th-large"></i> Matriz de Desarrollo</a></li>
+            <li><a href="#conclusion" class="nav-link"><i class="fas fa-flag-checkered"></i> Conclusión</a></li>
+        </ul>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <!-- Hero Section -->
+        <section class="hero-section" 
+            style="background: linear-gradient(rgba(106, 27, 154, 0.7), rgba(106, 27, 154, 0.7)), url('https://images.unsplash.com/photo-1557683316-973673baf926?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') center/cover no-repeat; background-attachment: fixed;">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-8">
+                        <h1 class="display-4 fw-bold">Plan de Gobierno Nacional 2026-2031</h1>
+                        <p class="lead">"La República, todas las peruanas y peruanos, la soñamos juntos"</p>
+                    </div>
+                    <div class="col-lg-4 text-center">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/c/c7/Partido_Morado_logo.svg" alt="Partido Morado" class="img-fluid rounded shadow-lg" style="max-height: 300px; background: white; padding: 20px;">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Content -->
+        <div class="container">
+            <!-- I. Visión General y Principios Fundamentales -->
+            <div class="row mb-5 section-anchor" id="vision">
+                <div class="col-12">
+                    <div class="card formula-card">
+                        <div class="card-header">
+                            <h3>Visión General y Principios Fundamentales</h3>
+                        </div>
+                        <div class="card-body">
+                            <p><strong>Título del Plan</strong>: “La República, todas las peruanas y peruanos, la soñamos juntos”.</p>
+                            <p><strong>Visión al 2050</strong>: Un Perú democrático, justo y próspero, alineado con el Acuerdo Nacional y los ODS de la ONU. Enfoque en libertad real (oportunidades efectivas, no solo ausencia de coerción), inspirado en Amartya Sen y Martha Nussbaum.</p>
+                            <p><strong>Doctrina</strong>: Republicanismo de centro – pragmatismo, equilibrio entre libertad individual y bien común, rechazo a extremos ideológicos.</p>
+                            <h5>Principios Fundamentales del Partido Morado</h5>
+                            <ul>
+                                <li>Integridad republicana (lucha contra corrupción).</li>
+                                <li>Habilitación de capacidades humanas (Estado como facilitador, no paternalista).</li>
+                                <li>Economía al servicio de las personas (crecimiento inclusivo, no solo PBI).</li>
+                                <li>Sostenibilidad intergeneracional (armonía con el entorno).</li>
+                            </ul>
+                            <div class="step-box">
+                                <h5>Mensaje clave para debates</h5>
+                                <p>"No hacemos política para servirnos del poder, sino para que el poder sirva al pueblo. Construimos una República viable, justa y humana."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- II. Diagnóstico Nacional: Los 10 Problemas Críticos (dinámico) -->
+            <div class="row mb-5 section-anchor" id="diagnostico">
+                <div class="col-12">
+                    <div class="card formula-card">
+                        <div class="card-header">
+                            <h3 id="diagnostico-title">Cargando...</h3>
+                        </div>
+                        <div class="card-body">
+                            <p id="diagnostico-intro">Cargando...</p>
+                            <div class="table-responsive">
+                                <table class="example-table mt-3">
+                                    <thead>
+                                        <tr>
+                                            <th>#</th>
+                                            <th>Problema</th>
+                                            <th>Descripción Breve</th>
+                                            <th>Datos Clave</th>
+                                            <th>Detalle</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="diagnostico-table-body">
+                                        <!-- Se llenará dinámicamente -->
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- III. Ejes Estratégicos -->
+            <div class="row mb-5 section-anchor" id="ejes">
+                <div class="col-12">
+                    <div class="card formula-card">
+                        <div class="card-header">
+                            <h3>Ejes Estratégicos: El ¿Cómo?</h3>
+                        </div>
+                        <div class="card-body">
+                            <!-- Eje 1 (dinámico) -->
+                            <h4 id="eje1-title">Cargando Eje 1...</h4>
+                            <p id="eje1-description">Cargando descripción...</p>
+                            <div class="table-responsive">
+                                <table class="example-table mt-3">
+                                    <thead>
+                                        <tr>
+                                            <th>Garantía</th>
+                                            <th>Línea</th>
+                                            <th>Propuestas Clave</th>
+                                            <th>Metas</th>
+                                            <th>Detalle</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="eje1-table-body"></tbody>
+                                </table>
+                            </div>
+                            <div class="step-box mt-4">
+                                <h5>Ejemplo de interconexión</h5>
+                                <p>Nutrición × Matriz Productiva = Agricultura familiar biofortificada.</p>
+                            </div>
+
+                            <!-- Eje 2 (dinámico) -->
+                            <h4 class="mt-5" id="eje2-title">Cargando Eje 2...</h4>
+                            <p id="eje2-description">Cargando descripción...</p>
+                            <div class="table-responsive">
+                                <table class="example-table mt-3">
+                                    <thead>
+                                        <tr>
+                                            <th>Estrategia</th>
+                                            <th>Eje</th>
+                                            <th>Propuestas Clave</th>
+                                            <th>Metas</th>
+                                            <th>Detalle</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="eje2-table-body"></tbody>
+                                </table>
+                            </div>
+                            <div class="step-box mt-4">
+                                <h5>Mensaje central</h5>
+                                <p>"Crecemos para que todos vivan mejor, no solo para aumentar el PBI."</p>
+                            </div>
+
+                            <!-- Eje 3 (dinámico) -->
+                            <h4 class="mt-5" id="eje3-title">Cargando Eje 3...</h4>
+                            <p id="eje3-description">Cargando descripción...</p>
+                            <div class="table-responsive">
+                                <table class="example-table mt-3">
+                                    <thead>
+                                        <tr>
+                                            <th>Estrategia</th>
+                                            <th>Línea Principal</th>
+                                            <th>Propuestas Clave</th>
+                                            <th>Metas / Inversión</th>
+                                            <th>Detalle</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="eje3-table-body"></tbody>
+                                </table>
+                            </div>
+                            <div class="step-box mt-4">
+                                <h5>3 Horizontes Temporales</h5>
+                                <ul>
+                                    <li>0-18 meses: Recuperación básica.</li>
+                                    <li>18m-4 años: Transformación estructural.</li>
+                                    <li>4-10 años: Consolidación cultural.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- IV. Matriz de Desarrollo Nacional -->
+            <div class="row mb-5 section-anchor" id="matriz">
+                <div class="col-12">
+                    <div class="card formula-card">
+                        <div class="card-header">
+                            <h3>La Matriz de Desarrollo Nacional: Integración Transversal (11×8=88 Áreas)</h3>
+                        </div>
+                        <div class="card-body">
+                            <p><strong>Metodología</strong>: Basada en Modelo de Sistema Viable (VSM) de Stafford Beer – cada propuesta es un sistema viable con capacidad de operar, coordinarse, aprender y mejorar.</p>
+                            <p><strong>Arquitectura</strong>: Intersecciones entre Desarrollo Humano (filas) y Económico (columnas) + conexión con Transformación del Estado.</p>
+                            <p><strong>Diferenciación</strong>: Evaluado 16.5/20 por Videnza (1er lugar); superior a planes tradicionales por integración (evita duplicidades y vacíos).</p>
+                            <h5>Ejemplos concretos de intersecciones</h5>
+                            <ul>
+                                <li>Nutrición × Matriz Productiva = Agricultura familiar biofortificada (integra humano y económico).</li>
+                                <li>Educación × Servicios Digitales = Plataformas de aprendizaje + gestión escolar.</li>
+                                <li>Seguridad × Trabajo = Formalización reduce criminalidad.</li>
+                                <li>Salud × Infraestructura = Hospitales accesibles en macrorregiones.</li>
+                                <li>Ambiente × Economía Circular = Reciclaje como empleo verde.</li>
+                            </ul>
+                            <div class="step-box mt-4">
+                                <h5>Mensaje clave</h5>
+                                <p>"No capítulos aislados: una matriz sistémica para problemas sistémicos."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- V. Conclusión Transversal -->
+            <div class="row mb-5 section-anchor" id="conclusion">
+                <div class="col-12">
+                    <div class="card formula-card">
+                        <div class="card-header">
+                            <h3>Conclusión Transversal y Llamado a Acción</h3>
+                        </div>
+                        <div class="card-body">
+                            <p><strong>Interconexión</strong>: Desarrollo Humano sin Económico es aspiración; sin Transformación del Estado, inviable.</p>
+                            <p><strong>Impacto Esperado</strong>: Reducción pobreza, informalidad y corrupción; cohesión nacional.</p>
+                            <div class="step-box">
+                                <h5>Llamado para Candidatos</h5>
+                                <p>"Usen esta síntesis para debates: comiencen con un problema diagnóstico, propongan una intersección de matriz y cierren con visión republicana. ¡Construyamos la República juntos!"</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer>
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-6">
+                        <h5>Partido Morado</h5>
+                        <p>Haciendo Patria - Construyendo una República viable.</p>
+                    </div>
+                    <div class="col-md-6 text-md-end">
+                        <p>© 2026 Partido Morado. Todos los derechos reservados.</p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Contenedores para modales dinámicos -->
+    <div id="diagnostico-modals"></div>
+    <div id="eje1-modals"></div>
+    <div id="eje2-modals"></div>
+    <div id="eje3-modals"></div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

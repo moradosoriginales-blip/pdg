@@ -1,0 +1,149 @@
+{
+  "title": "Eje 1: Desarrollo Humano (Habilitador de Capacidades – 11 Líneas, Agrupadas en 4 Garantías)",
+  "description": "El Estado como Habilitador de Capacidades Humanas. Un plan para que cada peruano pueda desarrollar plenamente su potencial y contribuir al florecimiento colectivo.",
+  "garantias": [
+    {
+      "garantia": "Desarrollo Biológico",
+      "lineas": [
+        {
+          "id": 1,
+          "linea": "1. Nutrición",
+          "propuestas": "App de seguimiento nutricional + historia clínica digital + monitoreo de anemia",
+          "metas": "Desnutrición: 12.1% → 3%; Anemia: 43.7% → 15%"
+        },
+        {
+          "id": 2,
+          "linea": "2. Salud Preventiva y Curativa",
+          "propuestas": "6 Macrorregiones de salud especializadas; Historia clínica electrónica interoperable; Atención primaria fortalecida",
+          "metas": "Gasto de bolsillo: 30% → 20%; Camas UCI: 2.3 → 12 por 100,000 hab"
+        }
+      ]
+    },
+    {
+      "garantia": "Pertenencia y Construcción Social",
+      "lineas": [
+        {
+          "id": 3,
+          "linea": "3. Educación y Deporte",
+          "propuestas": "7 Macrorregiones educativas con especialización; Carrera pública magisterial meritocrática; Educación técnica vinculada a demanda laboral",
+          "metas": "PISA: último tercio → top regional; 68% estudiantes sin nivel mínimo en matemáticas → reducción significativa"
+        },
+        {
+          "id": 4,
+          "linea": "4. Arte y Cultura",
+          "propuestas": "Red nacional de centros culturales comunitarios; Protección y puesta en valor del patrimonio; Industrias creativas como motor económico",
+          "metas": "Mayor acceso a cultura; Integración cultural en desarrollo económico"
+        },
+        {
+          "id": 5,
+          "linea": "5. Habitabilidad",
+          "propuestas": "Vivienda social + agua + saneamiento + energía",
+          "metas": "Vivienda social: 100,000 unidades/año; Agua y saneamiento urbano: 95%; Energía eléctrica rural: 98%"
+        }
+      ]
+    },
+    {
+      "garantia": "Vida Digna y Seguridad",
+      "lineas": [
+        {
+          "id": 6,
+          "linea": "6. Movilidad Segura",
+          "propuestas": "Sistemas integrados de transporte público; Conectividad territorial",
+          "metas": "Reducir tiempo promedio de transporte: 3 horas → 2 horas diarias (Lima)"
+        },
+        {
+          "id": 7,
+          "linea": "7. Seguridad Ciudadana",
+          "propuestas": "Policía comunitaria con presencia territorial; 100 Bases de Operaciones Avanzadas; Recuperación de territorios controlados por crimen organizado",
+          "metas": "Homicidios: 8.2 → 4.5 por 100,000"
+        },
+        {
+          "id": 8,
+          "linea": "8. Justicia y DDHH",
+          "propuestas": "Sistema de justicia eficaz y transparente; Procesos ágiles; Protección efectiva de DDHH",
+          "metas": "Procesos: 4.2 años → 18 meses promedio"
+        },
+        {
+          "id": 9,
+          "linea": "9. Integración Social",
+          "propuestas": "Transformar estructuras excluyentes; Accesibilidad universal; Autonomía personal con apoyos",
+          "metas": "Mayor inclusión social"
+        }
+      ]
+    },
+    {
+      "garantia": "Futuro Sostenible",
+      "lineas": [
+        {
+          "id": 10,
+          "linea": "10. Protección Ambiental",
+          "propuestas": "Economía circular y gestión integral de residuos; Protección de ecosistemas críticos; Transición energética hacia renovables; Control de minería ilegal",
+          "metas": "Reciclaje formal: 3% → aumento significativo; Reducción deforestación"
+        },
+        {
+          "id": 11,
+          "linea": "11. Manejo de Emergencias",
+          "propuestas": "Sistema Nacional de Gestión de Riesgos fortalecido; Infraestructura resiliente; Prevención y alerta temprana",
+          "metas": "Mejor respuesta coordinada a desastres"
+        }
+      ]
+    }
+  ],
+  "detalle": [
+    {
+      "id": 1,
+      "titulo": "1. Nutrición",
+      "contenido": "La nutrición es la base del desarrollo humano. Un niño desnutrido o con anemia crónica no puede desarrollar plenamente sus capacidades cognitivas y físicas. Esto compromete irreversiblemente su libertad real y su proyecto de vida. El Estado, como habilitador de capacidades, debe garantizar acceso universal a alimentación adecuada, monitoreo continuo y promoción de la agricultura familiar biofortificada. De nada sirve declarar un derecho si no hay condiciones materiales para ejercerlo."
+    },
+    {
+      "id": 2,
+      "titulo": "2. Salud Preventiva y Curativa",
+      "contenido": "De nada sirve tener derecho a la salud si no hay hospitales accesibles ni atención primaria efectiva. El sistema actual está fragmentado, colapsado y genera gasto de bolsillo excesivo. La reorganización en macrorregiones especializadas, la historia clínica electrónica interoperable y el fortalecimiento de la atención primaria son pasos indispensables para garantizar la libertad real en salud, evitando que la enfermedad sea una condena a la pobreza o la exclusión."
+    },
+    {
+      "id": 3,
+      "titulo": "3. Educación y Deporte",
+      "contenido": "De nada sirve tener derecho a la educación si no hay conectividad digital ni calidad docente. El talento peruano está siendo desaprovechado por un sistema en crisis. La creación de macrorregiones educativas especializadas, la carrera pública meritocrática y la vinculación con la demanda laboral real buscan transformar la educación en el principal habilitador de capacidades, permitiendo que cada peruano construya su proyecto de vida con dignidad y autonomía."
+    },
+    {
+      "id": 4,
+      "titulo": "4. Arte y Cultura",
+      "contenido": "La cultura no es un lujo, es un derecho y un motor de cohesión social e identidad. La diversidad cultural peruana debe ser protegida y puesta en valor como fuente de oportunidades económicas y de sentido colectivo. La red nacional de centros culturales comunitarios y el impulso a las industrias creativas permiten que todos los peruanos, sin excepción, accedan a bienes culturales y participen en el florecimiento colectivo."
+    },
+    {
+      "id": 5,
+      "titulo": "5. Habitabilidad",
+      "contenido": "Una vivienda digna, agua potable, saneamiento y energía son condiciones materiales básicas para ejercer la libertad. Millones de peruanos viven en condiciones precarias que limitan su desarrollo y perpetúan la exclusión. El programa masivo de vivienda social y la universalización de servicios básicos son indispensables para que cada persona pueda construir su proyecto de vida sin las barreras de la indignidad habitacional."
+    },
+    {
+      "id": 6,
+      "titulo": "6. Movilidad Segura",
+      "contenido": "La movilidad es esencial para acceder a oportunidades educativas, laborales y sociales. El tiempo perdido en traslados en ciudades como Lima reduce productividad y calidad de vida. Los sistemas integrados de transporte público y la conectividad territorial multimodal buscan eliminar esta barrera estructural, habilitando la libertad de movimiento y el acceso efectivo a derechos."
+    },
+    {
+      "id": 7,
+      "titulo": "7. Seguridad Ciudadana",
+      "contenido": "La seguridad es un derecho fundamental y condición para el ejercicio de todas las demás libertades. La ausencia de presencia policial efectiva en gran parte del territorio permite el avance del crimen organizado. La policía comunitaria, las bases avanzadas y la recuperación progresiva de territorios son pasos necesarios para que los peruanos puedan vivir sin miedo y ejercer su libertad real."
+    },
+    {
+      "id": 8,
+      "titulo": "8. Justicia y DDHH",
+      "contenido": "Un sistema de justicia lento, ineficiente y percibido como corrupto niega el acceso efectivo a derechos. La protección de los derechos humanos, especialmente de poblaciones vulnerables, es esencial para la dignidad y la libertad real. Procesos ágiles, transparentes y meritocráticos son indispensables para que la justicia deje de ser un privilegio y se convierta en un derecho universal."
+    },
+    {
+      "id": 9,
+      "titulo": "9. Integración Social",
+      "contenido": "La exclusión por discapacidad, origen étnico, orientación sexual o identidad de género limita el florecimiento humano. La accesibilidad universal y los apoyos personalizados para autonomía son herramientas para transformar estructuras excluyentes y garantizar que todos, sin excepción, puedan participar plenamente en la vida social y económica."
+    },
+    {
+      "id": 10,
+      "titulo": "10. Protección Ambiental",
+      "contenido": "La sostenibilidad intergeneracional es un principio republicano fundamental. La depredación ambiental actual compromete el futuro de las próximas generaciones y la libertad de quienes dependen de los ecosistemas. La economía circular, la protección de ecosistemas críticos y la transición energética son indispensables para armonizar desarrollo y conservación."
+    },
+    {
+      "id": 11,
+      "titulo": "11. Manejo de Emergencias",
+      "contenido": "El Perú es altamente vulnerable a desastres naturales y antrópicos. Un sistema de gestión de riesgos débil multiplica el impacto humano y económico de las emergencias. El fortalecimiento del sistema nacional, la infraestructura resiliente y la prevención efectiva son condiciones para proteger la vida y el proyecto de vida de cada peruano."
+    }
+  ]
+}

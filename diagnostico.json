@@ -1,0 +1,97 @@
+{
+  "title": "Diagnóstico Nacional: Los 10 Problemas Críticos",
+  "intro": "Los problemas del Perú no son sectoriales, son sistémicos. Requieren soluciones integradas, no parches.",
+  "columns": ["#", "Problema", "Descripción Breve", "Datos Clave", "Detalle"],
+  "rows": [
+    {
+      "id": 1,
+      "numero": 1,
+      "problema": "Inseguridad ciudadana y criminalidad",
+      "descripcionBreve": "Amenaza cotidiana por crimen organizado.",
+      "datosClave": "Homicidios: 8.2 por 100,000 hab (duplicado en 8 años); 35% territorio sin policía.",
+      "detalleTitulo": "Inseguridad ciudadana y criminalidad: la amenaza cotidiana",
+      "detalleContenido": "El crimen organizado y la violencia cotidiana amenazan la vida diaria de millones de peruanos. Los homicidios se han duplicado en los últimos 8 años, alcanzando 8.2 por cada 100,000 habitantes. El 35% del territorio nacional carece de presencia policial efectiva, mientras que la minería ilegal controla más de 150,000 hectáreas, financiando economías criminales como el narcotráfico, extorsiones y sicariato. Esto genera miedo constante en la población, limita la inversión privada y afecta gravemente la calidad de vida en barrios y regiones enteras."
+    },
+    {
+      "id": 2,
+      "numero": 2,
+      "problema": "Corrupción sistémica",
+      "descripcionBreve": "Cáncer que devora al Estado.",
+      "datosClave": "85% percibe impunidad total; 25+ leyes pro-crimen (2020-2024).",
+      "detalleTitulo": "Corrupción sistémica: el cáncer que devora al estado",
+      "detalleContenido": "La corrupción se ha institucionalizado en el Estado peruano, generando una percepción de impunidad total en el 85% de la ciudadanía. Entre 2020 y 2024 se aprobaron más de 25 leyes que debilitaron los mecanismos de control (leyes pro-crimen). La Contraloría perdió el 18% de su capacidad y la Junta Nacional de Justicia el 22%, facilitando la captura del Estado por intereses privados y políticos. Esto destruye la confianza en las instituciones y desvía recursos que deberían destinarse a salud, educación y seguridad."
+    },
+    {
+      "id": 3,
+      "numero": 3,
+      "problema": "Crisis política e institucional",
+      "descripcionBreve": "Deslegitimación del Estado.",
+      "datosClave": "Aprobación Congreso <10%; captura de instituciones.",
+      "detalleTitulo": "Crisis política e institucional: la deslegitimación del estado",
+      "detalleContenido": "El Congreso tiene aprobación por debajo del 10%. Se ha producido captura de organismos autónomos, ruptura del balance de poderes, privilegios ofensivos y legislación improvisada que favorece impunidad. Esto genera una profunda deslegitimación del Estado como garante del bien común y dificulta cualquier reforma estructural."
+    },
+    {
+      "id": 4,
+      "numero": 4,
+      "problema": "Desempleo y precarización laboral",
+      "descripcionBreve": "Estancamiento económico.",
+      "datosClave": "Informalidad: 73%; tiempo para abrir empresa: 26.5 días.",
+      "detalleTitulo": "Desempleo y precarización laboral",
+      "detalleContenido": "La informalidad laboral alcanza el 73%. El tiempo promedio para abrir una empresa es de 26.5 días (promedio OCDE: 4.5 días). El costo de formalización representa el 35% del ingreso per cápita anual, condenando a millones a trabajos precarios sin derechos laborales ni protección social, lo que perpetúa la pobreza y la desigualdad."
+    },
+    {
+      "id": 5,
+      "numero": 5,
+      "problema": "Pobreza, desigualdad y crisis nutricional",
+      "descripcionBreve": "Emergencia humanitaria.",
+      "datosClave": "Anemia infantil: 43.7%; desnutrición crónica: 12.1%.",
+      "detalleTitulo": "Pobreza, desigualdad y crisis nutricional: la emergencia humanitaria silenciosa",
+      "detalleContenido": "Anemia infantil afecta al 43.7% de niños de 6 a 35 meses, y la desnutrición crónica al 12.1% de menores de 5 años. La brecha rural-urbana es dramática (51.9% vs 40.2% en anemia). Millones de peruanos viven en pobreza extrema sin acceso a alimentación adecuada, lo que compromete irreversiblemente el desarrollo cognitivo y físico de las nuevas generaciones."
+    },
+    {
+      "id": 6,
+      "numero": 6,
+      "problema": "Sistema de salud colapsado",
+      "descripcionBreve": "Derecho negado.",
+      "datosClave": "Gasto de bolsillo: 30%; camas UCI: 2.3 por 100,000 hab.",
+      "detalleTitulo": "Sistema de salud colapsado: el derecho negado",
+      "detalleContenido": "El gasto de bolsillo en salud es del 30% (promedio OCDE 20%). Solo hay 2.3 camas UCI por 100,000 habitantes (OCDE 12). El sistema está fragmentado entre MINSA, EsSalud, FF.AA., Policía y privados, generando inequidad, colapso en atención y mortalidad evitable en emergencias."
+    },
+    {
+      "id": 7,
+      "numero": 7,
+      "problema": "Educación pública en crisis",
+      "descripcionBreve": "Talento desaprovechado.",
+      "datosClave": "PISA 2022: último tercio regional; 40% escuelas sin agua.",
+      "detalleTitulo": "Educación pública en crisis: el talento desaprovechado",
+      "detalleContenido": "Perú se ubica en el último tercio regional en PISA 2022. El 68% de estudiantes no alcanza el nivel mínimo en matemáticas. El 40% de escuelas públicas carece de agua potable. Esta crisis limita severamente el desarrollo del capital humano y perpetúa la desigualdad generacional."
+    },
+    {
+      "id": 8,
+      "numero": 8,
+      "problema": "Minería ilegal y economías criminales",
+      "descripcionBreve": "Depredación organizada.",
+      "datosClave": "Controla 150,000 ha; deforestación y contaminación.",
+      "detalleTitulo": "Minería ilegal y economías criminales: la depredación organizada",
+      "detalleContenido": "La minería ilegal controla 150,000 hectáreas, causando deforestación masiva, contaminación de ríos con mercurio y financiamiento de crimen organizado. Genera pérdidas económicas millonarias y conflictos violentos con comunidades, afectando la soberanía territorial y el medio ambiente."
+    },
+    {
+      "id": 9,
+      "numero": 9,
+      "problema": "Condiciones de vida precarias",
+      "descripcionBreve": "Exclusión de millones.",
+      "datosClave": "Agua/saneamiento urbano: <95%; energía rural: <98%.",
+      "detalleTitulo": "Condiciones de vida precarias: la exclusión de millones",
+      "detalleContenido": "Acceso a agua potable y saneamiento en áreas urbanas es inferior al 95%, y la electrificación rural no llega al 98%. Millones viven en viviendas inadecuadas, hacinamiento y sin servicios básicos, profundizando la exclusión social y limitando el desarrollo humano integral."
+    },
+    {
+      "id": 10,
+      "numero": 10,
+      "problema": "Conflictos socioambientales",
+      "descripcionBreve": "Bomba de tiempo territorial.",
+      "datosClave": "Expansión urbana caótica; conflictos por recursos.",
+      "detalleTitulo": "Conflictos socioambientales: la bomba de tiempo territorial",
+      "detalleContenido": "La expansión urbana caótica invade tierras agrícolas y zonas de riesgo. La explotación de recursos naturales sin planificación genera conflictos permanentes entre minería, agricultura, conservación y comunidades indígenas, con riesgo de escalada violenta y bloqueo de proyectos de desarrollo sostenible."
+    }
+  ]
+}
